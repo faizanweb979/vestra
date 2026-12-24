@@ -75,9 +75,10 @@ h1.title{margin:0;font-weight:400;font-size:calc(55.7 * var(--u));letter-spacing
 .pill-add svg{width:calc(14 * var(--u));height:auto;display:block;}
 .badge.pop{animation:badgePop .35s ease;}
 @keyframes badgePop{0%{transform:scale(1);}40%{transform:scale(1.5);}100%{transform:scale(1);}}
-.pill.pulse{animation:pillPulse .7s ease;}
+.pill.pulse{animation:pillPulse 1s ease;}
 @keyframes pillPulse{0%{box-shadow:0 0 0 0 rgba(24,34,45,.35);}100%{box-shadow:0 0 0 16px rgba(24,34,45,0);}}
 .toast{position:fixed;left:50%;bottom:118px;transform:translate(-50%,8px);background:#18222D;color:#fff;font-family:'Inter',sans-serif;font-size:13.5px;font-weight:400;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
 
 /* ---------- drag hint ---------- */
 .drag-hint{position:absolute;right:calc(44 * var(--u));bottom:calc(66 * var(--u));display:flex;align-items:center;gap:calc(12 * var(--u));font-weight:400;font-size:calc(14.5 * var(--u));color:var(--ink);z-index:3;pointer-events:none;}
